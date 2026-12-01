@@ -617,6 +617,11 @@
                         "url": "https://dist.pkgx.dev/scaleway.com/linux/x86-64/v2.67.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/scaleway.com/linux/x86-64/v2.67.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/scaleway.com/linux/x86-64/v2.67.0.tar.gz.sha256sum"
+                    },
+                    "2.68.0": {
+                        "url": "https://dist.pkgx.dev/scaleway.com/linux/x86-64/v2.68.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/scaleway.com/linux/x86-64/v2.68.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/scaleway.com/linux/x86-64/v2.68.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -884,6 +889,11 @@
                         "url": "https://dist.pkgx.dev/scaleway.com/linux/aarch64/v2.67.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/scaleway.com/linux/aarch64/v2.67.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/scaleway.com/linux/aarch64/v2.67.0.tar.gz.sha256sum"
+                    },
+                    "2.68.0": {
+                        "url": "https://dist.pkgx.dev/scaleway.com/linux/aarch64/v2.68.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/scaleway.com/linux/aarch64/v2.68.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/scaleway.com/linux/aarch64/v2.68.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -6453,6 +6463,11 @@
                         "url": "https://dist.pkgx.dev/open.longbridge.com/linux/x86-64/v0.32.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/open.longbridge.com/linux/x86-64/v0.32.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/open.longbridge.com/linux/x86-64/v0.32.0.tar.gz.sha256sum"
+                    },
+                    "0.33.0": {
+                        "url": "https://dist.pkgx.dev/open.longbridge.com/linux/x86-64/v0.33.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/open.longbridge.com/linux/x86-64/v0.33.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/open.longbridge.com/linux/x86-64/v0.33.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -6610,6 +6625,11 @@
                         "url": "https://dist.pkgx.dev/open.longbridge.com/linux/aarch64/v0.32.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/open.longbridge.com/linux/aarch64/v0.32.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/open.longbridge.com/linux/aarch64/v0.32.0.tar.gz.sha256sum"
+                    },
+                    "0.33.0": {
+                        "url": "https://dist.pkgx.dev/open.longbridge.com/linux/aarch64/v0.33.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/open.longbridge.com/linux/aarch64/v0.33.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/open.longbridge.com/linux/aarch64/v0.33.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -24837,6 +24857,11 @@
                         "url": "https://dist.pkgx.dev/oracle.com/truffleruby/linux/aarch64/v40.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/oracle.com/truffleruby/linux/aarch64/v40.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/oracle.com/truffleruby/linux/aarch64/v40.0.0.tar.gz.sha256sum"
+                    },
+                    "40.1.0": {
+                        "url": "https://dist.pkgx.dev/oracle.com/truffleruby/linux/aarch64/v40.1.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/oracle.com/truffleruby/linux/aarch64/v40.1.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/oracle.com/truffleruby/linux/aarch64/v40.1.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -31309,6 +31334,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/git-delta/linux/x86-64/v0.22.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/x86-64/v0.22.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/x86-64/v0.22.0.tar.gz.sha256sum"
+                    },
+                    "0.23.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/git-delta/linux/x86-64/v0.23.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/x86-64/v0.23.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/x86-64/v0.23.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -31441,6 +31471,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/git-delta/linux/aarch64/v0.22.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/aarch64/v0.22.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/aarch64/v0.22.0.tar.gz.sha256sum"
+                    },
+                    "0.23.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/git-delta/linux/aarch64/v0.23.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/aarch64/v0.23.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/git-delta/linux/aarch64/v0.23.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -34365,6 +34400,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/x86-64/v2.54.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/x86-64/v2.54.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/x86-64/v2.54.2.tar.gz.sha256sum"
+                    },
+                    "2.54.3": {
+                        "url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/x86-64/v2.54.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/x86-64/v2.54.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/x86-64/v2.54.3.tar.gz.sha256sum"
                     }
                 }
             },
@@ -36939,6 +36979,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/aarch64/v2.54.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/aarch64/v2.54.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/aarch64/v2.54.2.tar.gz.sha256sum"
+                    },
+                    "2.54.3": {
+                        "url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/aarch64/v2.54.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/aarch64/v2.54.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/spider_cli/linux/aarch64/v2.54.3.tar.gz.sha256sum"
                     }
                 }
             }
@@ -40639,6 +40684,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/b3sum/linux/x86-64/v1.8.8.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/x86-64/v1.8.8.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/x86-64/v1.8.8.tar.gz.sha256sum"
+                    },
+                    "1.8.9": {
+                        "url": "https://dist.pkgx.dev/crates.io/b3sum/linux/x86-64/v1.8.9.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/x86-64/v1.8.9.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/x86-64/v1.8.9.tar.gz.sha256sum"
                     }
                 }
             },
@@ -40665,6 +40715,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/b3sum/linux/aarch64/v1.8.8.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/aarch64/v1.8.8.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/aarch64/v1.8.8.tar.gz.sha256sum"
+                    },
+                    "1.8.9": {
+                        "url": "https://dist.pkgx.dev/crates.io/b3sum/linux/aarch64/v1.8.9.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/aarch64/v1.8.9.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/b3sum/linux/aarch64/v1.8.9.tar.gz.sha256sum"
                     }
                 }
             }
@@ -44220,6 +44275,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/fselect/linux/x86-64/v0.10.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/fselect/linux/x86-64/v0.10.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/fselect/linux/x86-64/v0.10.4.tar.gz.sha256sum"
+                    },
+                    "0.10.5": {
+                        "url": "https://dist.pkgx.dev/crates.io/fselect/linux/x86-64/v0.10.5.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/fselect/linux/x86-64/v0.10.5.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/fselect/linux/x86-64/v0.10.5.tar.gz.sha256sum"
                     }
                 }
             },
@@ -44346,6 +44406,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/fselect/linux/aarch64/v0.10.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/fselect/linux/aarch64/v0.10.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/fselect/linux/aarch64/v0.10.4.tar.gz.sha256sum"
+                    },
+                    "0.10.5": {
+                        "url": "https://dist.pkgx.dev/crates.io/fselect/linux/aarch64/v0.10.5.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/fselect/linux/aarch64/v0.10.5.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/fselect/linux/aarch64/v0.10.5.tar.gz.sha256sum"
                     }
                 }
             }
@@ -49132,6 +49197,11 @@
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/bat/linux/x86-64/v0.26.1.tar.gz.sha256sum",
                         "sha256sum": "eb92b263c7f95e8cc6f7d3ac6cc3e95c7735cc223bb118848656e7e685eed947",
                         "size": 3386996
+                    },
+                    "0.27.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/bat/linux/x86-64/v0.27.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/bat/linux/x86-64/v0.27.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/bat/linux/x86-64/v0.27.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -49178,6 +49248,11 @@
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/bat/linux/aarch64/v0.26.1.tar.gz.sha256sum",
                         "sha256sum": "e75dfe7f36afd70b2529deff15f6435d20f01836d889c6749aed4b072c39222c",
                         "size": 3222946
+                    },
+                    "0.27.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/bat/linux/aarch64/v0.27.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/bat/linux/aarch64/v0.27.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/bat/linux/aarch64/v0.27.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -53849,6 +53924,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/qsv/linux/x86-64/v29.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/qsv/linux/x86-64/v29.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/qsv/linux/x86-64/v29.0.0.tar.gz.sha256sum"
+                    },
+                    "30.0.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/qsv/linux/x86-64/v30.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/qsv/linux/x86-64/v30.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/qsv/linux/x86-64/v30.0.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -54110,6 +54190,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/qsv/linux/aarch64/v29.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/qsv/linux/aarch64/v29.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/qsv/linux/aarch64/v29.0.0.tar.gz.sha256sum"
+                    },
+                    "30.0.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/qsv/linux/aarch64/v30.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/qsv/linux/aarch64/v30.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/qsv/linux/aarch64/v30.0.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -56991,6 +57076,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/x86-64/v1.28.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/x86-64/v1.28.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/x86-64/v1.28.0.tar.gz.sha256sum"
+                    },
+                    "1.29.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/x86-64/v1.29.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/x86-64/v1.29.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/x86-64/v1.29.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -57247,6 +57337,11 @@
                         "url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/aarch64/v1.28.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/aarch64/v1.28.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/aarch64/v1.28.0.tar.gz.sha256sum"
+                    },
+                    "1.29.0": {
+                        "url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/aarch64/v1.29.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/aarch64/v1.29.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/crates.io/cargo-binstall/linux/aarch64/v1.29.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -65324,6 +65419,11 @@
                         "url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/x86-64/v2.6.6.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/x86-64/v2.6.6.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/x86-64/v2.6.6.tar.gz.sha256sum"
+                    },
+                    "2.6.8": {
+                        "url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/x86-64/v2.6.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/x86-64/v2.6.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/x86-64/v2.6.8.tar.gz.sha256sum"
                     }
                 }
             },
@@ -66154,6 +66254,11 @@
                         "url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/aarch64/v2.6.6.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/aarch64/v2.6.6.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/aarch64/v2.6.6.tar.gz.sha256sum"
+                    },
+                    "2.6.8": {
+                        "url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/aarch64/v2.6.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/aarch64/v2.6.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/moonrepo.dev/moon/linux/aarch64/v2.6.8.tar.gz.sha256sum"
                     }
                 }
             }
@@ -70838,6 +70943,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/folly/linux/x86-64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/folly/linux/x86-64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/folly/linux/x86-64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/folly/linux/x86-64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/folly/linux/x86-64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/folly/linux/x86-64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -72023,6 +72133,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/folly/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/folly/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/folly/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/folly/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/folly/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/folly/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -73100,6 +73215,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/fb303/linux/x86-64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/x86-64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/x86-64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/fb303/linux/x86-64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/x86-64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/x86-64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -74075,6 +74195,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/fb303/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/fb303/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fb303/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -75357,6 +75482,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/x86-64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/x86-64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/x86-64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/x86-64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/x86-64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/x86-64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -76349,6 +76479,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/mvfst/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -77811,6 +77946,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/watchman/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/watchman/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/watchman/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/watchman/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/watchman/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/watchman/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -79033,6 +79173,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/wangle/linux/x86-64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/x86-64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/x86-64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/wangle/linux/x86-64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/x86-64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/x86-64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -80142,6 +80287,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/wangle/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/wangle/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/wangle/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -81314,6 +81464,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/x86-64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/x86-64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/x86-64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/x86-64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/x86-64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/x86-64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -82410,6 +82565,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/edencommon/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -83497,6 +83657,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/x86-64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/x86-64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/x86-64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/x86-64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/x86-64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/x86-64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -84441,6 +84606,11 @@
                         "url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/facebook.com/fbthrift/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -87717,6 +87887,11 @@
                         "url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/x86-64/v20260923.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/x86-64/v20260923.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/x86-64/v20260923.0.0.tar.gz.sha256sum"
+                    },
+                    "20261129.0.0": {
+                        "url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/x86-64/v20261129.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/x86-64/v20261129.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/x86-64/v20261129.0.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -87817,6 +87992,11 @@
                         "url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/aarch64/v20260923.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/aarch64/v20260923.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/aarch64/v20260923.0.0.tar.gz.sha256sum"
+                    },
+                    "20261129.0.0": {
+                        "url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/aarch64/v20261129.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/aarch64/v20261129.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/chiark.greenend.org.uk/puzzles/linux/aarch64/v20261129.0.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -89860,6 +90040,11 @@
                         "url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/x86-64/v1.19.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/x86-64/v1.19.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/x86-64/v1.19.1.tar.gz.sha256sum"
+                    },
+                    "1.19.2": {
+                        "url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/x86-64/v1.19.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/x86-64/v1.19.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/x86-64/v1.19.2.tar.gz.sha256sum"
                     }
                 }
             },
@@ -90283,6 +90468,11 @@
                         "url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/aarch64/v1.19.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/aarch64/v1.19.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/aarch64/v1.19.1.tar.gz.sha256sum"
+                    },
+                    "1.19.2": {
+                        "url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/aarch64/v1.19.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/aarch64/v1.19.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pypa.github.io/pipx/linux/aarch64/v1.19.2.tar.gz.sha256sum"
                     }
                 }
             }
@@ -109861,6 +110051,11 @@
                         "sha256sum_url": "https://dist.pkgx.dev/gnu.org/gsl/linux/x86-64/v2.8.0.tar.gz.sha256sum",
                         "sha256sum": "f2bceb8be3dede64f1b622e50441bb1b9e74b40cd066f88e1aaf0cae0fa8f5ac",
                         "size": 3536165
+                    },
+                    "2.9.0": {
+                        "url": "https://dist.pkgx.dev/gnu.org/gsl/linux/x86-64/v2.9.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/gnu.org/gsl/linux/x86-64/v2.9.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/gnu.org/gsl/linux/x86-64/v2.9.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -109872,6 +110067,11 @@
                         "sha256sum_url": "https://dist.pkgx.dev/gnu.org/gsl/linux/aarch64/v2.8.0.tar.gz.sha256sum",
                         "sha256sum": "36d5570af57c33a5ed12354caea2f67ac906df128630036d48b644bc70b24cf4",
                         "size": 9871961
+                    },
+                    "2.9.0": {
+                        "url": "https://dist.pkgx.dev/gnu.org/gsl/linux/aarch64/v2.9.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/gnu.org/gsl/linux/aarch64/v2.9.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/gnu.org/gsl/linux/aarch64/v2.9.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -128005,6 +128205,11 @@
                         "url": "https://dist.pkgx.dev/jbang.dev/linux/x86-64/v0.143.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/jbang.dev/linux/x86-64/v0.143.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/jbang.dev/linux/x86-64/v0.143.0.tar.gz.sha256sum"
+                    },
+                    "0.144.0": {
+                        "url": "https://dist.pkgx.dev/jbang.dev/linux/x86-64/v0.144.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/jbang.dev/linux/x86-64/v0.144.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/jbang.dev/linux/x86-64/v0.144.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -128337,6 +128542,11 @@
                         "url": "https://dist.pkgx.dev/jbang.dev/linux/aarch64/v0.143.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/jbang.dev/linux/aarch64/v0.143.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/jbang.dev/linux/aarch64/v0.143.0.tar.gz.sha256sum"
+                    },
+                    "0.144.0": {
+                        "url": "https://dist.pkgx.dev/jbang.dev/linux/aarch64/v0.144.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/jbang.dev/linux/aarch64/v0.144.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/jbang.dev/linux/aarch64/v0.144.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -134759,6 +134969,16 @@
                         "sha256sum_url": "https://dist.pkgx.dev/lxml.de/linux/x86-64/v6.1.1.tar.gz.sha256sum",
                         "sha256sum": "e3821aeac449a48ad81ef94e03511cc374d57507cb92fa7e8a9751c20b5b4331",
                         "size": 2262295
+                    },
+                    "6.2.0": {
+                        "url": "https://dist.pkgx.dev/lxml.de/linux/x86-64/v6.2.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/lxml.de/linux/x86-64/v6.2.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/lxml.de/linux/x86-64/v6.2.0.tar.gz.sha256sum"
+                    },
+                    "6.2.1": {
+                        "url": "https://dist.pkgx.dev/lxml.de/linux/x86-64/v6.2.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/lxml.de/linux/x86-64/v6.2.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/lxml.de/linux/x86-64/v6.2.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -134910,6 +135130,16 @@
                         "sha256sum_url": "https://dist.pkgx.dev/lxml.de/linux/aarch64/v6.1.1.tar.gz.sha256sum",
                         "sha256sum": "be99409f2a04c35cc9b92154e4457cc9531cb25bc64d0a280d883480c11f9fd7",
                         "size": 6194661
+                    },
+                    "6.2.0": {
+                        "url": "https://dist.pkgx.dev/lxml.de/linux/aarch64/v6.2.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/lxml.de/linux/aarch64/v6.2.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/lxml.de/linux/aarch64/v6.2.0.tar.gz.sha256sum"
+                    },
+                    "6.2.1": {
+                        "url": "https://dist.pkgx.dev/lxml.de/linux/aarch64/v6.2.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/lxml.de/linux/aarch64/v6.2.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/lxml.de/linux/aarch64/v6.2.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -145375,6 +145605,11 @@
                         "url": "https://dist.pkgx.dev/sing-box.app/linux/x86-64/v1.14.5.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/sing-box.app/linux/x86-64/v1.14.5.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/sing-box.app/linux/x86-64/v1.14.5.tar.gz.sha256sum"
+                    },
+                    "1.14.6": {
+                        "url": "https://dist.pkgx.dev/sing-box.app/linux/x86-64/v1.14.6.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/sing-box.app/linux/x86-64/v1.14.6.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/sing-box.app/linux/x86-64/v1.14.6.tar.gz.sha256sum"
                     }
                 }
             },
@@ -146398,6 +146633,11 @@
                         "url": "https://dist.pkgx.dev/mercurial-scm.org/linux/x86-64/v7.2.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/x86-64/v7.2.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/x86-64/v7.2.4.tar.gz.sha256sum"
+                    },
+                    "7.2.5": {
+                        "url": "https://dist.pkgx.dev/mercurial-scm.org/linux/x86-64/v7.2.5.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/x86-64/v7.2.5.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/x86-64/v7.2.5.tar.gz.sha256sum"
                     }
                 }
             },
@@ -146631,6 +146871,11 @@
                         "url": "https://dist.pkgx.dev/mercurial-scm.org/linux/aarch64/v7.2.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/aarch64/v7.2.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/aarch64/v7.2.4.tar.gz.sha256sum"
+                    },
+                    "7.2.5": {
+                        "url": "https://dist.pkgx.dev/mercurial-scm.org/linux/aarch64/v7.2.5.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/aarch64/v7.2.5.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/mercurial-scm.org/linux/aarch64/v7.2.5.tar.gz.sha256sum"
                     }
                 }
             }
@@ -151370,6 +151615,11 @@
                         "url": "https://dist.pkgx.dev/openai.com/openai-python/linux/x86-64/v3.60.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/x86-64/v3.60.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/x86-64/v3.60.0.tar.gz.sha256sum"
+                    },
+                    "3.61.0": {
+                        "url": "https://dist.pkgx.dev/openai.com/openai-python/linux/x86-64/v3.61.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/x86-64/v3.61.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/x86-64/v3.61.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -154160,6 +154410,11 @@
                         "url": "https://dist.pkgx.dev/openai.com/openai-python/linux/aarch64/v3.60.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/aarch64/v3.60.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/aarch64/v3.60.0.tar.gz.sha256sum"
+                    },
+                    "3.61.0": {
+                        "url": "https://dist.pkgx.dev/openai.com/openai-python/linux/aarch64/v3.61.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/aarch64/v3.61.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/openai.com/openai-python/linux/aarch64/v3.61.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -159651,6 +159906,11 @@
                         "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v8.1.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v8.1.3.tar.gz.sha256sum"
                     },
+                    "8.1.4": {
+                        "url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v8.1.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v8.1.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v8.1.4.tar.gz.sha256sum"
+                    },
                     "9.0.0": {
                         "url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.0.tar.gz.asc",
@@ -159665,6 +159925,11 @@
                         "url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.2.tar.gz.sha256sum"
+                    },
+                    "9.0.3": {
+                        "url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.0.3.tar.gz.sha256sum"
                     },
                     "9.1.0": {
                         "url": "https://dist.pkgx.dev/ffmpeg.org/linux/x86-64/v9.1.0.tar.gz",
@@ -160002,6 +160267,11 @@
                         "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v8.1.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v8.1.3.tar.gz.sha256sum"
                     },
+                    "8.1.4": {
+                        "url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v8.1.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v8.1.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v8.1.4.tar.gz.sha256sum"
+                    },
                     "9.0.0": {
                         "url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.0.tar.gz.asc",
@@ -160016,6 +160286,11 @@
                         "url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.2.tar.gz.sha256sum"
+                    },
+                    "9.0.3": {
+                        "url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.0.3.tar.gz.sha256sum"
                     },
                     "9.1.0": {
                         "url": "https://dist.pkgx.dev/ffmpeg.org/linux/aarch64/v9.1.0.tar.gz",
@@ -199012,6 +199287,11 @@
                         "url": "https://dist.pkgx.dev/dozzle.dev/linux/x86-64/v11.5.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/dozzle.dev/linux/x86-64/v11.5.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/dozzle.dev/linux/x86-64/v11.5.0.tar.gz.sha256sum"
+                    },
+                    "11.6.0": {
+                        "url": "https://dist.pkgx.dev/dozzle.dev/linux/x86-64/v11.6.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/dozzle.dev/linux/x86-64/v11.6.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/dozzle.dev/linux/x86-64/v11.6.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -200021,6 +200301,11 @@
                         "url": "https://dist.pkgx.dev/dozzle.dev/linux/aarch64/v11.5.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/dozzle.dev/linux/aarch64/v11.5.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/dozzle.dev/linux/aarch64/v11.5.0.tar.gz.sha256sum"
+                    },
+                    "11.6.0": {
+                        "url": "https://dist.pkgx.dev/dozzle.dev/linux/aarch64/v11.6.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/dozzle.dev/linux/aarch64/v11.6.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/dozzle.dev/linux/aarch64/v11.6.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -220942,6 +221227,11 @@
                         "url": "https://dist.pkgx.dev/tox.wiki/linux/x86-64/v4.67.16.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/tox.wiki/linux/x86-64/v4.67.16.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/tox.wiki/linux/x86-64/v4.67.16.tar.gz.sha256sum"
+                    },
+                    "4.67.17": {
+                        "url": "https://dist.pkgx.dev/tox.wiki/linux/x86-64/v4.67.17.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/tox.wiki/linux/x86-64/v4.67.17.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/tox.wiki/linux/x86-64/v4.67.17.tar.gz.sha256sum"
                     }
                 }
             },
@@ -221704,6 +221994,11 @@
                         "url": "https://dist.pkgx.dev/tox.wiki/linux/aarch64/v4.67.16.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/tox.wiki/linux/aarch64/v4.67.16.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/tox.wiki/linux/aarch64/v4.67.16.tar.gz.sha256sum"
+                    },
+                    "4.67.17": {
+                        "url": "https://dist.pkgx.dev/tox.wiki/linux/aarch64/v4.67.17.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/tox.wiki/linux/aarch64/v4.67.17.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/tox.wiki/linux/aarch64/v4.67.17.tar.gz.sha256sum"
                     }
                 }
             }
@@ -242826,6 +243121,11 @@
                         "url": "https://dist.pkgx.dev/mycli.net/linux/x86-64/v2.32.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/mycli.net/linux/x86-64/v2.32.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/mycli.net/linux/x86-64/v2.32.1.tar.gz.sha256sum"
+                    },
+                    "2.32.2": {
+                        "url": "https://dist.pkgx.dev/mycli.net/linux/x86-64/v2.32.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/mycli.net/linux/x86-64/v2.32.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/mycli.net/linux/x86-64/v2.32.2.tar.gz.sha256sum"
                     }
                 }
             },
@@ -243183,6 +243483,11 @@
                         "url": "https://dist.pkgx.dev/mycli.net/linux/aarch64/v2.32.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/mycli.net/linux/aarch64/v2.32.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/mycli.net/linux/aarch64/v2.32.1.tar.gz.sha256sum"
+                    },
+                    "2.32.2": {
+                        "url": "https://dist.pkgx.dev/mycli.net/linux/aarch64/v2.32.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/mycli.net/linux/aarch64/v2.32.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/mycli.net/linux/aarch64/v2.32.2.tar.gz.sha256sum"
                     }
                 }
             }
@@ -246525,6 +246830,11 @@
                         "url": "https://dist.pkgx.dev/gohugo.io/linux/x86-64/v0.170.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/gohugo.io/linux/x86-64/v0.170.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/gohugo.io/linux/x86-64/v0.170.1.tar.gz.sha256sum"
+                    },
+                    "0.171.0": {
+                        "url": "https://dist.pkgx.dev/gohugo.io/linux/x86-64/v0.171.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/gohugo.io/linux/x86-64/v0.171.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/gohugo.io/linux/x86-64/v0.171.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -247747,6 +248057,71 @@
                         "url": "https://dist.pkgx.dev/gohugo.io/linux/aarch64/v0.170.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/gohugo.io/linux/aarch64/v0.170.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/gohugo.io/linux/aarch64/v0.170.1.tar.gz.sha256sum"
+                    },
+                    "0.171.0": {
+                        "url": "https://dist.pkgx.dev/gohugo.io/linux/aarch64/v0.171.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/gohugo.io/linux/aarch64/v0.171.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/gohugo.io/linux/aarch64/v0.171.0.tar.gz.sha256sum"
+                    }
+                }
+            }
+        }
+    },
+    "salsa.debian.org/salvage-team/rzip": {
+        "pantry": {
+            "distributable": {
+                "url": "https://salsa.debian.org/salvage-team/rzip/-/archive/debian%2F2.1-5/rzip-debian-2.1-5.tar.gz",
+                "strip-components": 1
+            },
+            "versions": [
+                2.1
+            ],
+            "build": {
+                "dependencies": {
+                    "linux": {
+                        "gnu.org/gcc": "*"
+                    },
+                    "sourceware.org/bzip2": "*"
+                },
+                "script": [
+                    "while IFS= read -r patch || [ -n \"$patch\" ]; do\n  [ -z \"$patch\" ] && continue\n  patch_file=\"debian/patches/$patch\"\n  [ -f \"$patch_file\" ] && patch -p1 < \"$patch_file\"\ndone < debian/patches/series\n",
+                    "./configure $ARGS",
+                    "make --jobs {{hw.concurrency}}",
+                    "make install"
+                ],
+                "env": {
+                    "ARGS": [
+                        "--prefix={{prefix}}"
+                    ],
+                    "CFLAGS": "-Wno-implicit-int"
+                }
+            },
+            "provides": [
+                "bin/rzip",
+                "bin/runzip"
+            ],
+            "test": {
+                "script": [
+                    "echo 'rzip {{version}} build successful'"
+                ]
+            }
+        },
+        "dist": {
+            "x86-64": {
+                "versions": {
+                    "2.1.0": {
+                        "url": "https://dist.pkgx.dev/salsa.debian.org/salvage-team/rzip/linux/x86-64/v2.1.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/salsa.debian.org/salvage-team/rzip/linux/x86-64/v2.1.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/salsa.debian.org/salvage-team/rzip/linux/x86-64/v2.1.0.tar.gz.sha256sum"
+                    }
+                }
+            },
+            "aarch64": {
+                "versions": {
+                    "2.1.0": {
+                        "url": "https://dist.pkgx.dev/salsa.debian.org/salvage-team/rzip/linux/aarch64/v2.1.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/salsa.debian.org/salvage-team/rzip/linux/aarch64/v2.1.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/salsa.debian.org/salvage-team/rzip/linux/aarch64/v2.1.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -249825,6 +250200,26 @@
                         "url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.57.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.57.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.57.0.tar.gz.sha256sum"
+                    },
+                    "0.57.1": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.57.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.57.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.57.1.tar.gz.sha256sum"
+                    },
+                    "0.58.0": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.58.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.58.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.58.0.tar.gz.sha256sum"
+                    },
+                    "0.59.0": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.59.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.59.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.59.0.tar.gz.sha256sum"
+                    },
+                    "0.60.0": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.60.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.60.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/x86-64/v0.60.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -249979,6 +250374,26 @@
                         "url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.57.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.57.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.57.0.tar.gz.sha256sum"
+                    },
+                    "0.57.1": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.57.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.57.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.57.1.tar.gz.sha256sum"
+                    },
+                    "0.58.0": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.58.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.58.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.58.0.tar.gz.sha256sum"
+                    },
+                    "0.59.0": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.59.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.59.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.59.0.tar.gz.sha256sum"
+                    },
+                    "0.60.0": {
+                        "url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.60.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.60.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/solidping.io/linux/aarch64/v0.60.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -255040,6 +255455,11 @@
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.9.41.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.9.41.4.tar.gz.sha256sum"
                     },
+                    "26.9.42.15": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.9.42.15.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.9.42.15.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.9.42.15.tar.gz.sha256sum"
+                    },
                     "26.10.2.103": {
                         "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.2.103.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.2.103.tar.gz.asc",
@@ -255105,6 +255525,21 @@
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.15.10.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.15.10.tar.gz.sha256sum"
                     },
+                    "26.10.16.15": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.16.15.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.16.15.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.16.15.tar.gz.sha256sum"
+                    },
+                    "26.10.17.2": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.17.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.17.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.17.2.tar.gz.sha256sum"
+                    },
+                    "26.10.18.3": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.18.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.18.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.10.18.3.tar.gz.sha256sum"
+                    },
                     "26.11.1.2942": {
                         "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.1.2942.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.1.2942.tar.gz.asc",
@@ -255124,6 +255559,16 @@
                         "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.4.11.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.4.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.4.11.tar.gz.sha256sum"
+                    },
+                    "26.11.5.8": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.5.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.5.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.5.8.tar.gz.sha256sum"
+                    },
+                    "26.11.6.4": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.6.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.6.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/x86-64/v26.11.6.4.tar.gz.sha256sum"
                     }
                 }
             },
@@ -255592,6 +256037,11 @@
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.9.41.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.9.41.4.tar.gz.sha256sum"
                     },
+                    "26.9.42.15": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.9.42.15.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.9.42.15.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.9.42.15.tar.gz.sha256sum"
+                    },
                     "26.10.2.103": {
                         "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.2.103.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.2.103.tar.gz.asc",
@@ -255657,6 +256107,21 @@
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.15.10.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.15.10.tar.gz.sha256sum"
                     },
+                    "26.10.16.15": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.16.15.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.16.15.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.16.15.tar.gz.sha256sum"
+                    },
+                    "26.10.17.2": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.17.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.17.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.17.2.tar.gz.sha256sum"
+                    },
+                    "26.10.18.3": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.18.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.18.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.10.18.3.tar.gz.sha256sum"
+                    },
                     "26.11.1.2942": {
                         "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.1.2942.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.1.2942.tar.gz.asc",
@@ -255676,6 +256141,16 @@
                         "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.4.11.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.4.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.4.11.tar.gz.sha256sum"
+                    },
+                    "26.11.5.8": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.5.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.5.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.5.8.tar.gz.sha256sum"
+                    },
+                    "26.11.6.4": {
+                        "url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.6.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.6.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/clickhouse.com/linux/aarch64/v26.11.6.4.tar.gz.sha256sum"
                     }
                 }
             }
@@ -259542,6 +260017,16 @@
                         "url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1410.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1410.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1410.tar.gz.sha256sum"
+                    },
+                    "9.2.1420": {
+                        "url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1420.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1420.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1420.tar.gz.sha256sum"
+                    },
+                    "9.2.1430": {
+                        "url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1430.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1430.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/linux/x86-64/v9.2.1430.tar.gz.sha256sum"
                     }
                 }
             },
@@ -259953,6 +260438,16 @@
                         "url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1410.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1410.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1410.tar.gz.sha256sum"
+                    },
+                    "9.2.1420": {
+                        "url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1420.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1420.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1420.tar.gz.sha256sum"
+                    },
+                    "9.2.1430": {
+                        "url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1430.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1430.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/linux/aarch64/v9.2.1430.tar.gz.sha256sum"
                     }
                 }
             }
@@ -260121,6 +260616,16 @@
                         "url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1410.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1410.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1410.tar.gz.sha256sum"
+                    },
+                    "9.2.1420": {
+                        "url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1420.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1420.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1420.tar.gz.sha256sum"
+                    },
+                    "9.2.1430": {
+                        "url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1430.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1430.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/xxd/linux/x86-64/v9.2.1430.tar.gz.sha256sum"
                     }
                 }
             },
@@ -260250,6 +260755,16 @@
                         "url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1410.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1410.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1410.tar.gz.sha256sum"
+                    },
+                    "9.2.1420": {
+                        "url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1420.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1420.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1420.tar.gz.sha256sum"
+                    },
+                    "9.2.1430": {
+                        "url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1430.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1430.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vim.org/xxd/linux/aarch64/v9.2.1430.tar.gz.sha256sum"
                     }
                 }
             }
@@ -264690,6 +265205,11 @@
                         "url": "https://dist.pkgx.dev/grpc.io/linux/x86-64/v1.85.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/grpc.io/linux/x86-64/v1.85.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/grpc.io/linux/x86-64/v1.85.4.tar.gz.sha256sum"
+                    },
+                    "1.86.0": {
+                        "url": "https://dist.pkgx.dev/grpc.io/linux/x86-64/v1.86.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/grpc.io/linux/x86-64/v1.86.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/grpc.io/linux/x86-64/v1.86.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -265214,6 +265734,11 @@
                         "url": "https://dist.pkgx.dev/grpc.io/linux/aarch64/v1.85.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/grpc.io/linux/aarch64/v1.85.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/grpc.io/linux/aarch64/v1.85.4.tar.gz.sha256sum"
+                    },
+                    "1.86.0": {
+                        "url": "https://dist.pkgx.dev/grpc.io/linux/aarch64/v1.86.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/grpc.io/linux/aarch64/v1.86.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/grpc.io/linux/aarch64/v1.86.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -278177,6 +278702,11 @@
                         "url": "https://dist.pkgx.dev/d2lang.com/linux/x86-64/v0.10.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/d2lang.com/linux/x86-64/v0.10.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/d2lang.com/linux/x86-64/v0.10.0.tar.gz.sha256sum"
+                    },
+                    "0.10.1": {
+                        "url": "https://dist.pkgx.dev/d2lang.com/linux/x86-64/v0.10.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/d2lang.com/linux/x86-64/v0.10.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/d2lang.com/linux/x86-64/v0.10.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -278280,6 +278810,11 @@
                         "url": "https://dist.pkgx.dev/d2lang.com/linux/aarch64/v0.10.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/d2lang.com/linux/aarch64/v0.10.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/d2lang.com/linux/aarch64/v0.10.0.tar.gz.sha256sum"
+                    },
+                    "0.10.1": {
+                        "url": "https://dist.pkgx.dev/d2lang.com/linux/aarch64/v0.10.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/d2lang.com/linux/aarch64/v0.10.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/d2lang.com/linux/aarch64/v0.10.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -279435,6 +279970,16 @@
                         "url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.15.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.15.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.15.tar.gz.sha256sum"
+                    },
+                    "1.55.16": {
+                        "url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.16.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.16.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.16.tar.gz.sha256sum"
+                    },
+                    "1.55.17": {
+                        "url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.17.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.17.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/stripe.com/linux/x86-64/v1.55.17.tar.gz.sha256sum"
                     }
                 }
             },
@@ -280454,6 +280999,16 @@
                         "url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.15.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.15.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.15.tar.gz.sha256sum"
+                    },
+                    "1.55.16": {
+                        "url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.16.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.16.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.16.tar.gz.sha256sum"
+                    },
+                    "1.55.17": {
+                        "url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.17.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.17.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/stripe.com/linux/aarch64/v1.55.17.tar.gz.sha256sum"
                     }
                 }
             }
@@ -300482,6 +301037,11 @@
                         "url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/x86-64/v10.6.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/x86-64/v10.6.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/x86-64/v10.6.0.tar.gz.sha256sum"
+                    },
+                    "10.7.0": {
+                        "url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/x86-64/v10.7.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/x86-64/v10.7.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/x86-64/v10.7.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -300720,6 +301280,11 @@
                         "url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/aarch64/v10.6.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/aarch64/v10.6.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/aarch64/v10.6.0.tar.gz.sha256sum"
+                    },
+                    "10.7.0": {
+                        "url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/aarch64/v10.7.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/aarch64/v10.7.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/opendev.org/openstack/python-openstackclient/linux/aarch64/v10.7.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -304617,6 +305182,11 @@
                         "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/x86-64/v3.2.4.tar.gz.sha256sum",
                         "sha256sum": "1acadf384900291c61b6668cdc65d9ecf127352b5d6f52e0012ba05f3fe31434",
                         "size": 95754
+                    },
+                    "3.2.6": {
+                        "url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/x86-64/v3.2.6.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/x86-64/v3.2.6.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/x86-64/v3.2.6.tar.gz.sha256sum"
                     }
                 }
             },
@@ -304656,6 +305226,11 @@
                         "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/aarch64/v3.2.4.tar.gz.sha256sum",
                         "sha256sum": "d2eed06a9c9863b59069c072985f2def9f77008bf6a0dadb8726f64a08301f3f",
                         "size": 95936
+                    },
+                    "3.2.6": {
+                        "url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/aarch64/v3.2.6.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/aarch64/v3.2.6.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_mixer/linux/aarch64/v3.2.6.tar.gz.sha256sum"
                     }
                 }
             }
@@ -304920,6 +305495,11 @@
                         "url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/x86-64/v3.4.8.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/x86-64/v3.4.8.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/x86-64/v3.4.8.tar.gz.sha256sum"
+                    },
+                    "3.4.10": {
+                        "url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/x86-64/v3.4.10.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/x86-64/v3.4.10.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/x86-64/v3.4.10.tar.gz.sha256sum"
                     }
                 }
             },
@@ -305067,6 +305647,11 @@
                         "url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/aarch64/v3.4.8.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/aarch64/v3.4.8.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/aarch64/v3.4.8.tar.gz.sha256sum"
+                    },
+                    "3.4.10": {
+                        "url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/aarch64/v3.4.10.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/aarch64/v3.4.10.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/libsdl.org/SDL_image/linux/aarch64/v3.4.10.tar.gz.sha256sum"
                     }
                 }
             }
@@ -313121,6 +313706,11 @@
                         "url": "https://dist.pkgx.dev/scala-sbt.org/linux/x86-64/v2.1.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/scala-sbt.org/linux/x86-64/v2.1.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/scala-sbt.org/linux/x86-64/v2.1.1.tar.gz.sha256sum"
+                    },
+                    "2.1.2": {
+                        "url": "https://dist.pkgx.dev/scala-sbt.org/linux/x86-64/v2.1.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/scala-sbt.org/linux/x86-64/v2.1.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/scala-sbt.org/linux/x86-64/v2.1.2.tar.gz.sha256sum"
                     }
                 }
             },
@@ -313504,6 +314094,11 @@
                         "url": "https://dist.pkgx.dev/scala-sbt.org/linux/aarch64/v2.1.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/scala-sbt.org/linux/aarch64/v2.1.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/scala-sbt.org/linux/aarch64/v2.1.1.tar.gz.sha256sum"
+                    },
+                    "2.1.2": {
+                        "url": "https://dist.pkgx.dev/scala-sbt.org/linux/aarch64/v2.1.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/scala-sbt.org/linux/aarch64/v2.1.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/scala-sbt.org/linux/aarch64/v2.1.2.tar.gz.sha256sum"
                     }
                 }
             }
@@ -328649,10 +329244,20 @@
                         "asc_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v5.1.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v5.1.3.tar.gz.sha256sum"
                     },
+                    "5.1.4": {
+                        "url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v5.1.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v5.1.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v5.1.4.tar.gz.sha256sum"
+                    },
                     "6.0.0": {
                         "url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v6.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v6.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v6.0.0.tar.gz.sha256sum"
+                    },
+                    "6.0.1": {
+                        "url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v6.0.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v6.0.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/groovy-lang.org/linux/x86-64/v6.0.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -328937,6 +329542,16 @@
                         "url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v5.1.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v5.1.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v5.1.3.tar.gz.sha256sum"
+                    },
+                    "5.1.4": {
+                        "url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v5.1.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v5.1.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v5.1.4.tar.gz.sha256sum"
+                    },
+                    "6.0.1": {
+                        "url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v6.0.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v6.0.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/groovy-lang.org/linux/aarch64/v6.0.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -404047,6 +404662,11 @@
                         "url": "https://dist.pkgx.dev/browser-use.com/linux/x86-64/v1.0.9.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/browser-use.com/linux/x86-64/v1.0.9.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/browser-use.com/linux/x86-64/v1.0.9.tar.gz.sha256sum"
+                    },
+                    "1.0.10": {
+                        "url": "https://dist.pkgx.dev/browser-use.com/linux/x86-64/v1.0.10.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/browser-use.com/linux/x86-64/v1.0.10.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/browser-use.com/linux/x86-64/v1.0.10.tar.gz.sha256sum"
                     }
                 }
             },
@@ -404819,6 +405439,11 @@
                         "url": "https://dist.pkgx.dev/browser-use.com/linux/aarch64/v1.0.9.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/browser-use.com/linux/aarch64/v1.0.9.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/browser-use.com/linux/aarch64/v1.0.9.tar.gz.sha256sum"
+                    },
+                    "1.0.10": {
+                        "url": "https://dist.pkgx.dev/browser-use.com/linux/aarch64/v1.0.10.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/browser-use.com/linux/aarch64/v1.0.10.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/browser-use.com/linux/aarch64/v1.0.10.tar.gz.sha256sum"
                     }
                 }
             }
@@ -407297,6 +407922,11 @@
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.12.119.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.12.119.tar.gz.sha256sum"
                     },
+                    "6.12.120": {
+                        "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.12.120.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.12.120.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.12.120.tar.gz.sha256sum"
+                    },
                     "6.17.9": {
                         "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.17.9.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.17.9.tar.gz.asc",
@@ -407612,6 +408242,11 @@
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.18.65.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.18.65.tar.gz.sha256sum"
                     },
+                    "6.18.66": {
+                        "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.18.66.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.18.66.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.18.66.tar.gz.sha256sum"
+                    },
                     "6.19.1": {
                         "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.19.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v6.19.1.tar.gz.asc",
@@ -407892,6 +408527,11 @@
                         "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v7.3.6.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v7.3.6.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v7.3.6.tar.gz.sha256sum"
+                    },
+                    "7.3.7": {
+                        "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v7.3.7.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v7.3.7.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/x86-64/v7.3.7.tar.gz.sha256sum"
                     }
                 }
             },
@@ -410235,6 +410875,11 @@
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.12.119.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.12.119.tar.gz.sha256sum"
                     },
+                    "6.12.120": {
+                        "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.12.120.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.12.120.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.12.120.tar.gz.sha256sum"
+                    },
                     "6.17.9": {
                         "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.17.9.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.17.9.tar.gz.asc",
@@ -410588,6 +411233,11 @@
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.18.65.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.18.65.tar.gz.sha256sum"
                     },
+                    "6.18.66": {
+                        "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.18.66.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.18.66.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.18.66.tar.gz.sha256sum"
+                    },
                     "6.19.1": {
                         "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.19.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v6.19.1.tar.gz.asc",
@@ -410866,6 +411516,11 @@
                         "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v7.3.6.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v7.3.6.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v7.3.6.tar.gz.sha256sum"
+                    },
+                    "7.3.7": {
+                        "url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v7.3.7.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v7.3.7.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kernel.org/linux-headers/linux/aarch64/v7.3.7.tar.gz.sha256sum"
                     }
                 }
             }
@@ -423994,6 +424649,11 @@
                         "asc_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.20.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.20.11.tar.gz.sha256sum"
                     },
+                    "2.20.12": {
+                        "url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.20.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.20.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.20.12.tar.gz.sha256sum"
+                    },
                     "2.21.1": {
                         "url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.21.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.21.1.tar.gz.asc",
@@ -424030,6 +424690,11 @@
                         "url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.22.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.22.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.22.0.tar.gz.sha256sum"
+                    },
+                    "2.22.1": {
+                        "url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.22.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.22.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/x86-64/v2.22.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -424853,6 +425518,11 @@
                         "asc_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.20.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.20.11.tar.gz.sha256sum"
                     },
+                    "2.20.12": {
+                        "url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.20.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.20.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.20.12.tar.gz.sha256sum"
+                    },
                     "2.21.0": {
                         "url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.21.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.21.0.tar.gz.asc",
@@ -424892,10 +425562,20 @@
                         "asc_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.21.6.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.21.6.tar.gz.sha256sum"
                     },
+                    "2.21.7": {
+                        "url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.21.7.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.21.7.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.21.7.tar.gz.sha256sum"
+                    },
                     "2.22.0": {
                         "url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.22.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.22.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.22.0.tar.gz.sha256sum"
+                    },
+                    "2.22.1": {
+                        "url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.22.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.22.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ansible.com/linux/aarch64/v2.22.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -441132,6 +441812,16 @@
                         "url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.12.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.12.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.12.2.tar.gz.sha256sum"
+                    },
+                    "3.13.1": {
+                        "url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.13.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.13.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.13.1.tar.gz.sha256sum"
+                    },
+                    "3.14.0": {
+                        "url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.14.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.14.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/werf.io/linux/x86-64/v3.14.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -443016,6 +443706,21 @@
                         "url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.12.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.12.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.12.2.tar.gz.sha256sum"
+                    },
+                    "3.13.0": {
+                        "url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.13.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.13.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.13.0.tar.gz.sha256sum"
+                    },
+                    "3.13.1": {
+                        "url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.13.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.13.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.13.1.tar.gz.sha256sum"
+                    },
+                    "3.14.0": {
+                        "url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.14.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.14.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/werf.io/linux/aarch64/v3.14.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -443546,6 +444251,11 @@
                         "url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/x86-64/v0.31.13.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/x86-64/v0.31.13.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/x86-64/v0.31.13.tar.gz.sha256sum"
+                    },
+                    "0.31.14": {
+                        "url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/x86-64/v0.31.14.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/x86-64/v0.31.14.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/x86-64/v0.31.14.tar.gz.sha256sum"
                     }
                 }
             },
@@ -443572,6 +444282,11 @@
                         "url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/aarch64/v0.31.13.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/aarch64/v0.31.13.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/aarch64/v0.31.13.tar.gz.sha256sum"
+                    },
+                    "0.31.14": {
+                        "url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/aarch64/v0.31.14.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/aarch64/v0.31.14.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/autotrace.sourceforge.net/linux/aarch64/v0.31.14.tar.gz.sha256sum"
                     }
                 }
             }
@@ -445739,6 +446454,16 @@
                         "url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.752.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.752.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.752.tar.gz.sha256sum"
+                    },
+                    "3.1.754": {
+                        "url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.754.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.754.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.754.tar.gz.sha256sum"
+                    },
+                    "3.1.756": {
+                        "url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.756.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.756.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/x86-64/v3.1.756.tar.gz.sha256sum"
                     }
                 }
             },
@@ -446255,6 +446980,16 @@
                         "url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.752.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.752.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.752.tar.gz.sha256sum"
+                    },
+                    "3.1.754": {
+                        "url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.754.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.754.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.754.tar.gz.sha256sum"
+                    },
+                    "3.1.756": {
+                        "url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.756.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.756.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/blacktop.github.io/ipsw/linux/aarch64/v3.1.756.tar.gz.sha256sum"
                     }
                 }
             }
@@ -458360,6 +459095,11 @@
                         "asc_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v24.22.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v24.22.3.tar.gz.sha256sum"
                     },
+                    "24.23.0": {
+                        "url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v24.23.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v24.23.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v24.23.0.tar.gz.sha256sum"
+                    },
                     "25.0.0": {
                         "url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v25.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v25.0.0.tar.gz.asc",
@@ -458567,6 +459307,11 @@
                         "url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v26.13.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v26.13.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v26.13.1.tar.gz.sha256sum"
+                    },
+                    "26.14.0": {
+                        "url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v26.14.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v26.14.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/nodejs.org/linux/aarch64/v26.14.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -474787,6 +475532,11 @@
                         "url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/x86-64/v1.34.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/x86-64/v1.34.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/x86-64/v1.34.0.tar.gz.sha256sum"
+                    },
+                    "1.34.1": {
+                        "url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/x86-64/v1.34.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/x86-64/v1.34.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/x86-64/v1.34.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -475545,6 +476295,11 @@
                         "url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/aarch64/v1.34.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/aarch64/v1.34.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/aarch64/v1.34.0.tar.gz.sha256sum"
+                    },
+                    "1.34.1": {
+                        "url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/aarch64/v1.34.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/aarch64/v1.34.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/mailpit.axllent.org/linux/aarch64/v1.34.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -476323,7 +477078,8 @@
                         "-DCMAKE_VERBOSE_MAKEFILE=ON",
                         "-Wno-dev",
                         "-DBUILD_TESTING=OFF",
-                        "-DENABLE_IPO=TRUE"
+                        "-DENABLE_IPO=TRUE",
+                        "-DENABLE_TESTING=OFF"
                     ]
                 }
             },
@@ -476506,6 +477262,11 @@
                         "url": "https://dist.pkgx.dev/ccache.dev/linux/x86-64/v4.14.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ccache.dev/linux/x86-64/v4.14.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ccache.dev/linux/x86-64/v4.14.3.tar.gz.sha256sum"
+                    },
+                    "4.14.4": {
+                        "url": "https://dist.pkgx.dev/ccache.dev/linux/x86-64/v4.14.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ccache.dev/linux/x86-64/v4.14.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ccache.dev/linux/x86-64/v4.14.4.tar.gz.sha256sum"
                     }
                 }
             },
@@ -476677,6 +477438,11 @@
                         "url": "https://dist.pkgx.dev/ccache.dev/linux/aarch64/v4.14.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/ccache.dev/linux/aarch64/v4.14.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/ccache.dev/linux/aarch64/v4.14.3.tar.gz.sha256sum"
+                    },
+                    "4.14.4": {
+                        "url": "https://dist.pkgx.dev/ccache.dev/linux/aarch64/v4.14.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/ccache.dev/linux/aarch64/v4.14.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/ccache.dev/linux/aarch64/v4.14.4.tar.gz.sha256sum"
                     }
                 }
             }
@@ -479250,6 +480016,11 @@
                         "url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/x86-64/v2.93.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/x86-64/v2.93.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/x86-64/v2.93.0.tar.gz.sha256sum"
+                    },
+                    "2.94.0": {
+                        "url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/x86-64/v2.94.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/x86-64/v2.94.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/x86-64/v2.94.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -479611,6 +480382,11 @@
                         "url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/aarch64/v2.93.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/aarch64/v2.93.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/aarch64/v2.93.0.tar.gz.sha256sum"
+                    },
+                    "2.94.0": {
+                        "url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/aarch64/v2.94.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/aarch64/v2.94.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/microsoft.com/azure-cli/linux/aarch64/v2.94.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -481261,6 +482037,11 @@
                         "url": "https://dist.pkgx.dev/communique.jdx.dev/linux/x86-64/v1.9.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/x86-64/v1.9.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/x86-64/v1.9.0.tar.gz.sha256sum"
+                    },
+                    "1.10.0": {
+                        "url": "https://dist.pkgx.dev/communique.jdx.dev/linux/x86-64/v1.10.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/x86-64/v1.10.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/x86-64/v1.10.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -481360,6 +482141,11 @@
                         "url": "https://dist.pkgx.dev/communique.jdx.dev/linux/aarch64/v1.9.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/aarch64/v1.9.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/aarch64/v1.9.0.tar.gz.sha256sum"
+                    },
+                    "1.10.0": {
+                        "url": "https://dist.pkgx.dev/communique.jdx.dev/linux/aarch64/v1.10.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/aarch64/v1.10.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/communique.jdx.dev/linux/aarch64/v1.10.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -490294,6 +491080,16 @@
                         "url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.19.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.19.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.19.tar.gz.sha256sum"
+                    },
+                    "5.2.20": {
+                        "url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.20.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.20.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.20.tar.gz.sha256sum"
+                    },
+                    "5.2.21": {
+                        "url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.21.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.21.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/aux4.io/linux/x86-64/v5.2.21.tar.gz.sha256sum"
                     }
                 }
             },
@@ -490634,6 +491430,16 @@
                         "url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.19.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.19.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.19.tar.gz.sha256sum"
+                    },
+                    "5.2.20": {
+                        "url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.20.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.20.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.20.tar.gz.sha256sum"
+                    },
+                    "5.2.21": {
+                        "url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.21.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.21.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/aux4.io/linux/aarch64/v5.2.21.tar.gz.sha256sum"
                     }
                 }
             }
@@ -491130,6 +491936,11 @@
                         "url": "https://dist.pkgx.dev/opentofu.org/linux/x86-64/v1.13.10.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/opentofu.org/linux/x86-64/v1.13.10.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/opentofu.org/linux/x86-64/v1.13.10.tar.gz.sha256sum"
+                    },
+                    "1.13.11": {
+                        "url": "https://dist.pkgx.dev/opentofu.org/linux/x86-64/v1.13.11.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/opentofu.org/linux/x86-64/v1.13.11.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/opentofu.org/linux/x86-64/v1.13.11.tar.gz.sha256sum"
                     }
                 }
             },
@@ -491583,6 +492394,11 @@
                         "url": "https://dist.pkgx.dev/opentofu.org/linux/aarch64/v1.13.10.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/opentofu.org/linux/aarch64/v1.13.10.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/opentofu.org/linux/aarch64/v1.13.10.tar.gz.sha256sum"
+                    },
+                    "1.13.11": {
+                        "url": "https://dist.pkgx.dev/opentofu.org/linux/aarch64/v1.13.11.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/opentofu.org/linux/aarch64/v1.13.11.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/opentofu.org/linux/aarch64/v1.13.11.tar.gz.sha256sum"
                     }
                 }
             }
@@ -500050,6 +500866,11 @@
                         "url": "https://dist.pkgx.dev/planetscale.com/linux/x86-64/v0.357.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/planetscale.com/linux/x86-64/v0.357.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/planetscale.com/linux/x86-64/v0.357.0.tar.gz.sha256sum"
+                    },
+                    "0.358.0": {
+                        "url": "https://dist.pkgx.dev/planetscale.com/linux/x86-64/v0.358.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/planetscale.com/linux/x86-64/v0.358.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/planetscale.com/linux/x86-64/v0.358.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -501165,6 +501986,11 @@
                         "url": "https://dist.pkgx.dev/planetscale.com/linux/aarch64/v0.357.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/planetscale.com/linux/aarch64/v0.357.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/planetscale.com/linux/aarch64/v0.357.0.tar.gz.sha256sum"
+                    },
+                    "0.358.0": {
+                        "url": "https://dist.pkgx.dev/planetscale.com/linux/aarch64/v0.358.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/planetscale.com/linux/aarch64/v0.358.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/planetscale.com/linux/aarch64/v0.358.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -504196,6 +505022,21 @@
                         "url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.23.0.tar.gz.sha256sum"
+                    },
+                    "12.24.0": {
+                        "url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.24.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.24.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.24.0.tar.gz.sha256sum"
+                    },
+                    "12.25.0": {
+                        "url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.25.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.25.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.25.0.tar.gz.sha256sum"
+                    },
+                    "12.25.1": {
+                        "url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.25.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.25.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/x86-64/v12.25.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -506267,6 +507108,21 @@
                         "url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.23.0.tar.gz.sha256sum"
+                    },
+                    "12.24.0": {
+                        "url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.24.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.24.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.24.0.tar.gz.sha256sum"
+                    },
+                    "12.25.0": {
+                        "url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.25.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.25.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.25.0.tar.gz.sha256sum"
+                    },
+                    "12.25.1": {
+                        "url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.25.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.25.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pnpm.io/linux/aarch64/v12.25.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -541238,6 +542094,11 @@
                         "url": "https://dist.pkgx.dev/hermes-agent.nousresearch.com/linux/aarch64/v0.23.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/hermes-agent.nousresearch.com/linux/aarch64/v0.23.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/hermes-agent.nousresearch.com/linux/aarch64/v0.23.4.tar.gz.sha256sum"
+                    },
+                    "0.23.5": {
+                        "url": "https://dist.pkgx.dev/hermes-agent.nousresearch.com/linux/aarch64/v0.23.5.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/hermes-agent.nousresearch.com/linux/aarch64/v0.23.5.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/hermes-agent.nousresearch.com/linux/aarch64/v0.23.5.tar.gz.sha256sum"
                     }
                 }
             }
@@ -549885,6 +550746,16 @@
                         "url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.10.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.10.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.10.tar.gz.sha256sum"
+                    },
+                    "2026.11.11": {
+                        "url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.11.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.11.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.11.tar.gz.sha256sum"
+                    },
+                    "2026.11.12": {
+                        "url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/x86-64/v2026.11.12.tar.gz.sha256sum"
                     }
                 }
             },
@@ -550512,6 +551383,16 @@
                         "url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.10.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.10.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.10.tar.gz.sha256sum"
+                    },
+                    "2026.11.11": {
+                        "url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.11.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.11.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.11.tar.gz.sha256sum"
+                    },
+                    "2026.11.12": {
+                        "url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/openclaw/openclaw/linux/aarch64/v2026.11.12.tar.gz.sha256sum"
                     }
                 }
             }
@@ -552949,6 +553830,11 @@
                         "url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/x86-64/v1.8.5.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/x86-64/v1.8.5.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/x86-64/v1.8.5.tar.gz.sha256sum"
+                    },
+                    "1.8.6": {
+                        "url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/x86-64/v1.8.6.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/x86-64/v1.8.6.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/x86-64/v1.8.6.tar.gz.sha256sum"
                     }
                 }
             },
@@ -553367,6 +554253,11 @@
                         "url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/aarch64/v1.8.5.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/aarch64/v1.8.5.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/aarch64/v1.8.5.tar.gz.sha256sum"
+                    },
+                    "1.8.6": {
+                        "url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/aarch64/v1.8.6.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/aarch64/v1.8.6.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/helmfile/helmfile/linux/aarch64/v1.8.6.tar.gz.sha256sum"
                     }
                 }
             }
@@ -554883,6 +555774,16 @@
                         "url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.21.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.21.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.21.0.tar.gz.sha256sum"
+                    },
+                    "1.30.0": {
+                        "url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.30.0.tar.gz.sha256sum"
+                    },
+                    "1.30.1": {
+                        "url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.30.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.30.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/x86-64/v1.30.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -555387,6 +556288,16 @@
                         "url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.21.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.21.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.21.0.tar.gz.sha256sum"
+                    },
+                    "1.30.0": {
+                        "url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.30.0.tar.gz.sha256sum"
+                    },
+                    "1.30.1": {
+                        "url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.30.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.30.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/gosom/google-maps-scraper/linux/aarch64/v1.30.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -555908,6 +556819,16 @@
                         "url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.0.tar.gz.sha256sum"
+                    },
+                    "5.8.1": {
+                        "url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.1.tar.gz.sha256sum"
+                    },
+                    "5.8.2": {
+                        "url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/x86-64/v5.8.2.tar.gz.sha256sum"
                     }
                 }
             },
@@ -556277,6 +557198,16 @@
                         "url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.0.tar.gz.sha256sum"
+                    },
+                    "5.8.1": {
+                        "url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.1.tar.gz.sha256sum"
+                    },
+                    "5.8.2": {
+                        "url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.2.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.2.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/go-acme/lego/linux/aarch64/v5.8.2.tar.gz.sha256sum"
                     }
                 }
             }
@@ -571265,6 +572196,11 @@
                         "url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/x86-64/v0.2.7.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/x86-64/v0.2.7.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/x86-64/v0.2.7.tar.gz.sha256sum"
+                    },
+                    "0.2.8": {
+                        "url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/x86-64/v0.2.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/x86-64/v0.2.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/x86-64/v0.2.8.tar.gz.sha256sum"
                     }
                 }
             },
@@ -571361,6 +572297,11 @@
                         "url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/aarch64/v0.2.7.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/aarch64/v0.2.7.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/aarch64/v0.2.7.tar.gz.sha256sum"
+                    },
+                    "0.2.8": {
+                        "url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/aarch64/v0.2.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/aarch64/v0.2.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/h4ckf0r0day/obscura/linux/aarch64/v0.2.8.tar.gz.sha256sum"
                     }
                 }
             }
@@ -574625,6 +575566,11 @@
                         "url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/x86-64/v2.73.6.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/x86-64/v2.73.6.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/x86-64/v2.73.6.tar.gz.sha256sum"
+                    },
+                    "2.73.7": {
+                        "url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/x86-64/v2.73.7.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/x86-64/v2.73.7.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/x86-64/v2.73.7.tar.gz.sha256sum"
                     }
                 }
             },
@@ -576959,6 +577905,11 @@
                         "url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/aarch64/v2.73.6.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/aarch64/v2.73.6.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/aarch64/v2.73.6.tar.gz.sha256sum"
+                    },
+                    "2.73.7": {
+                        "url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/aarch64/v2.73.7.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/aarch64/v2.73.7.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/Andriiklymiuk/corgi/linux/aarch64/v2.73.7.tar.gz.sha256sum"
                     }
                 }
             }
@@ -580436,6 +581387,16 @@
                         "url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.11.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.11.tar.gz.sha256sum"
+                    },
+                    "2.7.12": {
+                        "url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.12.tar.gz.sha256sum"
+                    },
+                    "2.7.13": {
+                        "url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.13.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.13.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/x86-64/v2.7.13.tar.gz.sha256sum"
                     }
                 }
             },
@@ -580572,6 +581533,16 @@
                         "url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.11.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.11.tar.gz.sha256sum"
+                    },
+                    "2.7.12": {
+                        "url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.12.tar.gz.sha256sum"
+                    },
+                    "2.7.13": {
+                        "url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.13.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.13.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/westes/flex/linux/aarch64/v2.7.13.tar.gz.sha256sum"
                     }
                 }
             }
@@ -580632,6 +581603,11 @@
                         "url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/x86-64/v1.26.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/x86-64/v1.26.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/x86-64/v1.26.2.tar.gz.sha256sum"
+                    },
+                    "1.26.3": {
+                        "url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/x86-64/v1.26.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/x86-64/v1.26.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/x86-64/v1.26.3.tar.gz.sha256sum"
                     }
                 }
             },
@@ -580658,6 +581634,11 @@
                         "url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/aarch64/v1.26.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/aarch64/v1.26.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/aarch64/v1.26.2.tar.gz.sha256sum"
+                    },
+                    "1.26.3": {
+                        "url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/aarch64/v1.26.3.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/aarch64/v1.26.3.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/kellyjonbrazil/jc/linux/aarch64/v1.26.3.tar.gz.sha256sum"
                     }
                 }
             }
@@ -590708,6 +591689,11 @@
                         "url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/x86-64/v2.2.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/x86-64/v2.2.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/x86-64/v2.2.3.tar.gz.sha256sum"
+                    },
+                    "2.2.4": {
+                        "url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/x86-64/v2.2.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/x86-64/v2.2.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/x86-64/v2.2.4.tar.gz.sha256sum"
                     }
                 }
             },
@@ -591864,6 +592850,11 @@
                         "url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/aarch64/v2.2.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/aarch64/v2.2.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/aarch64/v2.2.3.tar.gz.sha256sum"
+                    },
+                    "2.2.4": {
+                        "url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/aarch64/v2.2.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/aarch64/v2.2.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/evilmartians/lefthook/linux/aarch64/v2.2.4.tar.gz.sha256sum"
                     }
                 }
             }
@@ -599114,6 +600105,16 @@
                         "url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.15.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.15.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.15.tar.gz.sha256sum"
+                    },
+                    "1.0.16": {
+                        "url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.16.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.16.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.16.tar.gz.sha256sum"
+                    },
+                    "1.0.17": {
+                        "url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.17.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.17.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/x86-64/v1.0.17.tar.gz.sha256sum"
                     }
                 }
             },
@@ -599845,6 +600846,16 @@
                         "url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.15.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.15.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.15.tar.gz.sha256sum"
+                    },
+                    "1.0.16": {
+                        "url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.16.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.16.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.16.tar.gz.sha256sum"
+                    },
+                    "1.0.17": {
+                        "url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.17.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.17.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/jameswoolfenden/pike/linux/aarch64/v1.0.17.tar.gz.sha256sum"
                     }
                 }
             }
@@ -618769,6 +619780,11 @@
                         "url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/x86-64/v6.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/x86-64/v6.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/x86-64/v6.23.0.tar.gz.sha256sum"
+                    },
+                    "6.23.1": {
+                        "url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/x86-64/v6.23.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/x86-64/v6.23.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/x86-64/v6.23.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -618807,6 +619823,11 @@
                         "url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/aarch64/v6.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/aarch64/v6.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/aarch64/v6.23.0.tar.gz.sha256sum"
+                    },
+                    "6.23.1": {
+                        "url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/aarch64/v6.23.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/aarch64/v6.23.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/johnkerl/miller/linux/aarch64/v6.23.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -630291,6 +631312,11 @@
                         "url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/x86-64/v1.5.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/x86-64/v1.5.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/x86-64/v1.5.3.tar.gz.sha256sum"
+                    },
+                    "1.5.4": {
+                        "url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/x86-64/v1.5.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/x86-64/v1.5.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/x86-64/v1.5.4.tar.gz.sha256sum"
                     }
                 }
             },
@@ -631530,6 +632556,11 @@
                         "url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/aarch64/v1.5.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/aarch64/v1.5.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/aarch64/v1.5.3.tar.gz.sha256sum"
+                    },
+                    "1.5.4": {
+                        "url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/aarch64/v1.5.4.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/aarch64/v1.5.4.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/chainguard-dev/apko/linux/aarch64/v1.5.4.tar.gz.sha256sum"
                     }
                 }
             }
@@ -633203,6 +634234,11 @@
                         "url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/x86-64/v3.17.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/x86-64/v3.17.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/x86-64/v3.17.2.tar.gz.sha256sum"
+                    },
+                    "3.18.0": {
+                        "url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/x86-64/v3.18.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/x86-64/v3.18.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/x86-64/v3.18.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -633272,6 +634308,11 @@
                         "url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/aarch64/v3.17.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/aarch64/v3.17.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/aarch64/v3.17.2.tar.gz.sha256sum"
+                    },
+                    "3.18.0": {
+                        "url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/aarch64/v3.18.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/aarch64/v3.18.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/M-Igashi/mp3rgain/linux/aarch64/v3.18.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -636178,6 +637219,11 @@
                         "url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/x86-64/v2.71.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/x86-64/v2.71.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/x86-64/v2.71.0.tar.gz.sha256sum"
+                    },
+                    "2.72.0": {
+                        "url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/x86-64/v2.72.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/x86-64/v2.72.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/x86-64/v2.72.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -636591,6 +637637,11 @@
                         "url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/aarch64/v2.71.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/aarch64/v2.71.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/aarch64/v2.71.0.tar.gz.sha256sum"
+                    },
+                    "2.72.0": {
+                        "url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/aarch64/v2.72.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/aarch64/v2.72.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/fastfetch-cli/fastfetch/linux/aarch64/v2.72.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -637463,6 +638514,11 @@
                         "url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/x86-64/v0.11.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/x86-64/v0.11.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/x86-64/v0.11.0.tar.gz.sha256sum"
+                    },
+                    "0.11.1": {
+                        "url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/x86-64/v0.11.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/x86-64/v0.11.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/x86-64/v0.11.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -637524,6 +638580,11 @@
                         "url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/aarch64/v0.11.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/aarch64/v0.11.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/aarch64/v0.11.0.tar.gz.sha256sum"
+                    },
+                    "0.11.1": {
+                        "url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/aarch64/v0.11.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/aarch64/v0.11.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/lusingander/serie/linux/aarch64/v0.11.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -649306,6 +650367,11 @@
                         "url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/x86-64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/x86-64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/x86-64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/x86-64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/x86-64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/x86-64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -650485,6 +651551,11 @@
                         "url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/aarch64/v2026.11.23.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/aarch64/v2026.11.23.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/aarch64/v2026.11.23.0.tar.gz.sha256sum"
+                    },
+                    "2026.11.30.0": {
+                        "url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/aarch64/v2026.11.30.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/aarch64/v2026.11.30.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/facebookincubator/fizz/linux/aarch64/v2026.11.30.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -661318,6 +662389,11 @@
                         "url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/x86-64/v1.11.930.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/x86-64/v1.11.930.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/x86-64/v1.11.930.tar.gz.sha256sum"
+                    },
+                    "1.11.940": {
+                        "url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/x86-64/v1.11.940.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/x86-64/v1.11.940.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/x86-64/v1.11.940.tar.gz.sha256sum"
                     }
                 }
             },
@@ -666629,6 +667705,11 @@
                         "url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/aarch64/v1.11.930.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/aarch64/v1.11.930.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/aarch64/v1.11.930.tar.gz.sha256sum"
+                    },
+                    "1.11.940": {
+                        "url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/aarch64/v1.11.940.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/aarch64/v1.11.940.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/github.com/aws/aws-sdk-cpp/linux/aarch64/v1.11.940.tar.gz.sha256sum"
                     }
                 }
             }
@@ -668703,6 +669784,11 @@
                         "url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/x86-64/v20261119.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/x86-64/v20261119.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/x86-64/v20261119.0.0.tar.gz.sha256sum"
+                    },
+                    "20261130.0.0": {
+                        "url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/x86-64/v20261130.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/x86-64/v20261130.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/x86-64/v20261130.0.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -669294,6 +670380,11 @@
                         "url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/aarch64/v20261119.0.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/aarch64/v20261119.0.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/aarch64/v20261119.0.0.tar.gz.sha256sum"
+                    },
+                    "20261130.0.0": {
+                        "url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/aarch64/v20261130.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/aarch64/v20261130.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/rbenv.org/ruby-build/linux/aarch64/v20261130.0.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -677926,6 +679017,21 @@
                         "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.6.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.6.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.6.2.tar.gz.sha256sum"
+                    },
+                    "3.7.0": {
+                        "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.7.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.7.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.7.0.tar.gz.sha256sum"
+                    },
+                    "3.7.1": {
+                        "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.7.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.7.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.7.1.tar.gz.sha256sum"
+                    },
+                    "3.8.0": {
+                        "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.8.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.8.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/x86-64/v3.8.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -678553,6 +679659,21 @@
                         "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.6.2.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.6.2.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.6.2.tar.gz.sha256sum"
+                    },
+                    "3.7.0": {
+                        "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.7.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.7.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.7.0.tar.gz.sha256sum"
+                    },
+                    "3.7.1": {
+                        "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.7.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.7.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.7.1.tar.gz.sha256sum"
+                    },
+                    "3.8.0": {
+                        "url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.8.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.8.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/kiro.dev/cli/linux/aarch64/v3.8.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -687737,6 +688858,11 @@
                         "url": "https://dist.pkgx.dev/libvips.org/linux/x86-64/v8.18.8.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/libvips.org/linux/x86-64/v8.18.8.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/libvips.org/linux/x86-64/v8.18.8.tar.gz.sha256sum"
+                    },
+                    "8.19.0": {
+                        "url": "https://dist.pkgx.dev/libvips.org/linux/x86-64/v8.19.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/libvips.org/linux/x86-64/v8.19.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/libvips.org/linux/x86-64/v8.19.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -687878,6 +689004,11 @@
                         "url": "https://dist.pkgx.dev/libvips.org/linux/aarch64/v8.18.8.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/libvips.org/linux/aarch64/v8.18.8.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/libvips.org/linux/aarch64/v8.18.8.tar.gz.sha256sum"
+                    },
+                    "8.19.0": {
+                        "url": "https://dist.pkgx.dev/libvips.org/linux/aarch64/v8.19.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/libvips.org/linux/aarch64/v8.19.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/libvips.org/linux/aarch64/v8.19.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -688669,6 +689800,16 @@
                         "url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.0.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.0.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.0.1.tar.gz.sha256sum"
+                    },
+                    "5.1.0": {
+                        "url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.1.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.1.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.1.0.tar.gz.sha256sum"
+                    },
+                    "5.1.1": {
+                        "url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.1.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.1.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/localai.io/linux/x86-64/v5.1.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -689383,6 +690524,16 @@
                         "url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.0.1.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.0.1.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.0.1.tar.gz.sha256sum"
+                    },
+                    "5.1.0": {
+                        "url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.1.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.1.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.1.0.tar.gz.sha256sum"
+                    },
+                    "5.1.1": {
+                        "url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.1.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.1.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/localai.io/linux/aarch64/v5.1.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -694739,6 +695890,11 @@
                         "url": "https://dist.pkgx.dev/seaweedfs.com/linux/x86-64/v4.55.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/seaweedfs.com/linux/x86-64/v4.55.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/seaweedfs.com/linux/x86-64/v4.55.0.tar.gz.sha256sum"
+                    },
+                    "4.56.0": {
+                        "url": "https://dist.pkgx.dev/seaweedfs.com/linux/x86-64/v4.56.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/seaweedfs.com/linux/x86-64/v4.56.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/seaweedfs.com/linux/x86-64/v4.56.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -695241,6 +696397,11 @@
                         "url": "https://dist.pkgx.dev/seaweedfs.com/linux/aarch64/v4.55.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/seaweedfs.com/linux/aarch64/v4.55.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/seaweedfs.com/linux/aarch64/v4.55.0.tar.gz.sha256sum"
+                    },
+                    "4.56.0": {
+                        "url": "https://dist.pkgx.dev/seaweedfs.com/linux/aarch64/v4.56.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/seaweedfs.com/linux/aarch64/v4.56.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/seaweedfs.com/linux/aarch64/v4.56.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -698534,6 +699695,11 @@
                         "url": "https://dist.pkgx.dev/vector.dev/linux/x86-64/v0.62.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/vector.dev/linux/x86-64/v0.62.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/vector.dev/linux/x86-64/v0.62.0.tar.gz.sha256sum"
+                    },
+                    "0.63.0": {
+                        "url": "https://dist.pkgx.dev/vector.dev/linux/x86-64/v0.63.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vector.dev/linux/x86-64/v0.63.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vector.dev/linux/x86-64/v0.63.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -698575,6 +699741,11 @@
                         "url": "https://dist.pkgx.dev/vector.dev/linux/aarch64/v0.62.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/vector.dev/linux/aarch64/v0.62.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/vector.dev/linux/aarch64/v0.62.0.tar.gz.sha256sum"
+                    },
+                    "0.63.0": {
+                        "url": "https://dist.pkgx.dev/vector.dev/linux/aarch64/v0.63.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/vector.dev/linux/aarch64/v0.63.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/vector.dev/linux/aarch64/v0.63.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -700286,6 +701457,7 @@
                         "url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.2.15.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.2.15.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.2.15.tar.gz.sha256sum",
+                        "sha256sum": "401329e7d3b041519249f99b304b6f06d30c89e5459d60117c2e00472f3b9697",
                         "size": 73080832
                     },
                     "3.2.16": {
@@ -704035,6 +705207,11 @@
                         "url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.4.11.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.4.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.4.11.tar.gz.sha256sum"
+                    },
+                    "3.4.12": {
+                        "url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.4.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.4.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/checkov.io/linux/x86-64/v3.4.12.tar.gz.sha256sum"
                     }
                 }
             },
@@ -708179,6 +709356,11 @@
                         "url": "https://dist.pkgx.dev/checkov.io/linux/aarch64/v3.4.11.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/checkov.io/linux/aarch64/v3.4.11.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/checkov.io/linux/aarch64/v3.4.11.tar.gz.sha256sum"
+                    },
+                    "3.4.12": {
+                        "url": "https://dist.pkgx.dev/checkov.io/linux/aarch64/v3.4.12.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/checkov.io/linux/aarch64/v3.4.12.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/checkov.io/linux/aarch64/v3.4.12.tar.gz.sha256sum"
                     }
                 }
             }
@@ -709282,12 +710464,10 @@
                 }
             },
             "provides": [
-                "bin/rucio",
-                "bin/rucio-admin"
+                "bin/rucio"
             ],
             "test": [
-                "test \"$(rucio --version | tail -n1 |cut -d' ' -f 2)\" = {{version}}",
-                "test \"$(rucio-admin --version | tail -n1 |cut -d' ' -f 2)\" = {{version}}"
+                "test \"$(rucio --version | tail -n1 |cut -d' ' -f 2)\" = {{version}}"
             ]
         },
         "dist": {
@@ -709829,6 +711009,11 @@
                         "url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/x86-64/v41.5.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/x86-64/v41.5.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/x86-64/v41.5.3.tar.gz.sha256sum"
+                    },
+                    "42.0.0": {
+                        "url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/x86-64/v42.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/x86-64/v42.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/x86-64/v42.0.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -710368,6 +711553,11 @@
                         "url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/aarch64/v41.5.3.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/aarch64/v41.5.3.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/aarch64/v41.5.3.tar.gz.sha256sum"
+                    },
+                    "42.0.0": {
+                        "url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/aarch64/v42.0.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/aarch64/v42.0.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/rucio.cern.ch/rucio-client/linux/aarch64/v42.0.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -716993,6 +718183,11 @@
                         "url": "https://dist.pkgx.dev/pdm.fming.dev/linux/x86-64/v2.29.7.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/x86-64/v2.29.7.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/x86-64/v2.29.7.tar.gz.sha256sum"
+                    },
+                    "2.29.8": {
+                        "url": "https://dist.pkgx.dev/pdm.fming.dev/linux/x86-64/v2.29.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/x86-64/v2.29.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/x86-64/v2.29.8.tar.gz.sha256sum"
                     }
                 }
             },
@@ -717649,6 +718844,11 @@
                         "url": "https://dist.pkgx.dev/pdm.fming.dev/linux/aarch64/v2.29.7.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/aarch64/v2.29.7.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/aarch64/v2.29.7.tar.gz.sha256sum"
+                    },
+                    "2.29.8": {
+                        "url": "https://dist.pkgx.dev/pdm.fming.dev/linux/aarch64/v2.29.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/aarch64/v2.29.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pdm.fming.dev/linux/aarch64/v2.29.8.tar.gz.sha256sum"
                     }
                 }
             }
@@ -726570,6 +727770,11 @@
                         "url": "https://dist.pkgx.dev/fly.io/linux/x86-64/v0.5.19.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/fly.io/linux/x86-64/v0.5.19.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/fly.io/linux/x86-64/v0.5.19.tar.gz.sha256sum"
+                    },
+                    "0.5.20": {
+                        "url": "https://dist.pkgx.dev/fly.io/linux/x86-64/v0.5.20.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/fly.io/linux/x86-64/v0.5.20.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/fly.io/linux/x86-64/v0.5.20.tar.gz.sha256sum"
                     }
                 }
             },
@@ -730826,6 +732031,11 @@
                         "url": "https://dist.pkgx.dev/fly.io/linux/aarch64/v0.5.19.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/fly.io/linux/aarch64/v0.5.19.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/fly.io/linux/aarch64/v0.5.19.tar.gz.sha256sum"
+                    },
+                    "0.5.20": {
+                        "url": "https://dist.pkgx.dev/fly.io/linux/aarch64/v0.5.20.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/fly.io/linux/aarch64/v0.5.20.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/fly.io/linux/aarch64/v0.5.20.tar.gz.sha256sum"
                     }
                 }
             }
@@ -735107,6 +736317,11 @@
                         "url": "https://dist.pkgx.dev/cnquery.io/linux/x86-64/v14.14.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/cnquery.io/linux/x86-64/v14.14.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/cnquery.io/linux/x86-64/v14.14.0.tar.gz.sha256sum"
+                    },
+                    "14.15.0": {
+                        "url": "https://dist.pkgx.dev/cnquery.io/linux/x86-64/v14.15.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/cnquery.io/linux/x86-64/v14.15.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/cnquery.io/linux/x86-64/v14.15.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -736987,6 +738202,11 @@
                         "url": "https://dist.pkgx.dev/cnquery.io/linux/aarch64/v14.14.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/cnquery.io/linux/aarch64/v14.14.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/cnquery.io/linux/aarch64/v14.14.0.tar.gz.sha256sum"
+                    },
+                    "14.15.0": {
+                        "url": "https://dist.pkgx.dev/cnquery.io/linux/aarch64/v14.15.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/cnquery.io/linux/aarch64/v14.15.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/cnquery.io/linux/aarch64/v14.15.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -746344,6 +747564,11 @@
                         "url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/x86-64/v1.50.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/x86-64/v1.50.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/x86-64/v1.50.0.tar.gz.sha256sum"
+                    },
+                    "1.51.0": {
+                        "url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/x86-64/v1.51.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/x86-64/v1.51.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/x86-64/v1.51.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -746483,6 +747708,11 @@
                         "url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/aarch64/v1.50.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/aarch64/v1.50.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/aarch64/v1.50.0.tar.gz.sha256sum"
+                    },
+                    "1.51.0": {
+                        "url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/aarch64/v1.51.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/aarch64/v1.51.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/fnox.jdx.dev/linux/aarch64/v1.51.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -749833,6 +751063,11 @@
                         "url": "https://dist.pkgx.dev/jenkins-x.io/linux/x86-64/v3.17.129.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/jenkins-x.io/linux/x86-64/v3.17.129.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/jenkins-x.io/linux/x86-64/v3.17.129.tar.gz.sha256sum"
+                    },
+                    "3.17.130": {
+                        "url": "https://dist.pkgx.dev/jenkins-x.io/linux/x86-64/v3.17.130.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/jenkins-x.io/linux/x86-64/v3.17.130.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/jenkins-x.io/linux/x86-64/v3.17.130.tar.gz.sha256sum"
                     }
                 }
             },
@@ -750586,6 +751821,11 @@
                         "url": "https://dist.pkgx.dev/jenkins-x.io/linux/aarch64/v3.17.129.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/jenkins-x.io/linux/aarch64/v3.17.129.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/jenkins-x.io/linux/aarch64/v3.17.129.tar.gz.sha256sum"
+                    },
+                    "3.17.130": {
+                        "url": "https://dist.pkgx.dev/jenkins-x.io/linux/aarch64/v3.17.130.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/jenkins-x.io/linux/aarch64/v3.17.130.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/jenkins-x.io/linux/aarch64/v3.17.130.tar.gz.sha256sum"
                     }
                 }
             }
@@ -750766,6 +752006,11 @@
                         "url": "https://dist.pkgx.dev/hk.jdx.dev/linux/x86-64/v2.14.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/x86-64/v2.14.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/x86-64/v2.14.0.tar.gz.sha256sum"
+                    },
+                    "2.15.0": {
+                        "url": "https://dist.pkgx.dev/hk.jdx.dev/linux/x86-64/v2.15.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/x86-64/v2.15.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/x86-64/v2.15.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -750910,6 +752155,11 @@
                         "url": "https://dist.pkgx.dev/hk.jdx.dev/linux/aarch64/v2.14.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/aarch64/v2.14.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/aarch64/v2.14.0.tar.gz.sha256sum"
+                    },
+                    "2.15.0": {
+                        "url": "https://dist.pkgx.dev/hk.jdx.dev/linux/aarch64/v2.15.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/aarch64/v2.15.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/hk.jdx.dev/linux/aarch64/v2.15.0.tar.gz.sha256sum"
                     }
                 }
             }
@@ -751202,6 +752452,11 @@
                         "url": "https://dist.pkgx.dev/aube.jdx.dev/linux/x86-64/v2.11.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/x86-64/v2.11.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/x86-64/v2.11.0.tar.gz.sha256sum"
+                    },
+                    "2.11.1": {
+                        "url": "https://dist.pkgx.dev/aube.jdx.dev/linux/x86-64/v2.11.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/x86-64/v2.11.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/x86-64/v2.11.1.tar.gz.sha256sum"
                     }
                 }
             },
@@ -751461,6 +752716,11 @@
                         "url": "https://dist.pkgx.dev/aube.jdx.dev/linux/aarch64/v2.11.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/aarch64/v2.11.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/aarch64/v2.11.0.tar.gz.sha256sum"
+                    },
+                    "2.11.1": {
+                        "url": "https://dist.pkgx.dev/aube.jdx.dev/linux/aarch64/v2.11.1.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/aarch64/v2.11.1.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/aube.jdx.dev/linux/aarch64/v2.11.1.tar.gz.sha256sum"
                     }
                 }
             }
@@ -757916,6 +759176,11 @@
                         "asc_url": "https://dist.pkgx.dev/velero.io/linux/x86-64/v1.18.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/velero.io/linux/x86-64/v1.18.4.tar.gz.sha256sum"
                     },
+                    "1.18.5": {
+                        "url": "https://dist.pkgx.dev/velero.io/linux/x86-64/v1.18.5.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/velero.io/linux/x86-64/v1.18.5.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/velero.io/linux/x86-64/v1.18.5.tar.gz.sha256sum"
+                    },
                     "1.19.0": {
                         "url": "https://dist.pkgx.dev/velero.io/linux/x86-64/v1.19.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/velero.io/linux/x86-64/v1.19.0.tar.gz.asc",
@@ -757990,6 +759255,11 @@
                         "url": "https://dist.pkgx.dev/velero.io/linux/aarch64/v1.18.4.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/velero.io/linux/aarch64/v1.18.4.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/velero.io/linux/aarch64/v1.18.4.tar.gz.sha256sum"
+                    },
+                    "1.18.5": {
+                        "url": "https://dist.pkgx.dev/velero.io/linux/aarch64/v1.18.5.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/velero.io/linux/aarch64/v1.18.5.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/velero.io/linux/aarch64/v1.18.5.tar.gz.sha256sum"
                     },
                     "1.19.0": {
                         "url": "https://dist.pkgx.dev/velero.io/linux/aarch64/v1.19.0.tar.gz",
@@ -765020,6 +766290,11 @@
                         "url": "https://dist.pkgx.dev/groonga.org/linux/x86-64/v16.1.5.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/groonga.org/linux/x86-64/v16.1.5.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/groonga.org/linux/x86-64/v16.1.5.tar.gz.sha256sum"
+                    },
+                    "16.1.8": {
+                        "url": "https://dist.pkgx.dev/groonga.org/linux/x86-64/v16.1.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/groonga.org/linux/x86-64/v16.1.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/groonga.org/linux/x86-64/v16.1.8.tar.gz.sha256sum"
                     }
                 }
             },
@@ -765372,6 +766647,11 @@
                         "url": "https://dist.pkgx.dev/groonga.org/linux/aarch64/v16.1.5.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/groonga.org/linux/aarch64/v16.1.5.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/groonga.org/linux/aarch64/v16.1.5.tar.gz.sha256sum"
+                    },
+                    "16.1.8": {
+                        "url": "https://dist.pkgx.dev/groonga.org/linux/aarch64/v16.1.8.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/groonga.org/linux/aarch64/v16.1.8.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/groonga.org/linux/aarch64/v16.1.8.tar.gz.sha256sum"
                     }
                 }
             }
@@ -776527,6 +777807,11 @@
                         "url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/x86-64/v2.36.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/x86-64/v2.36.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/x86-64/v2.36.0.tar.gz.sha256sum"
+                    },
+                    "2.37.0": {
+                        "url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/x86-64/v2.37.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/x86-64/v2.37.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/x86-64/v2.37.0.tar.gz.sha256sum"
                     }
                 }
             },
@@ -776671,6 +777956,11 @@
                         "url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/aarch64/v2.36.0.tar.gz",
                         "asc_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/aarch64/v2.36.0.tar.gz.asc",
                         "sha256sum_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/aarch64/v2.36.0.tar.gz.sha256sum"
+                    },
+                    "2.37.0": {
+                        "url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/aarch64/v2.37.0.tar.gz",
+                        "asc_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/aarch64/v2.37.0.tar.gz.asc",
+                        "sha256sum_url": "https://dist.pkgx.dev/pitchfork.jdx.dev/linux/aarch64/v2.37.0.tar.gz.sha256sum"
                     }
                 }
             }
