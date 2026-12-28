@@ -19,14 +19,52 @@ build:
   dependencies:
     gnu.org/gperf: 3
     python.org: '>=3<3.12'
+    mesonbuild.com: '>=1.11'
+    ninja-build.org: '*'
+    freedesktop.org/pkg-config: '*'
   script:
-    - ./configure --prefix={{ prefix }}
-    - make --jobs {{ hw.concurrency }} install RUN_FC_CACHE_TEST=false
+    - run: ./configure --prefix={{ prefix }}
+      if: <2.19
+    - run: make --jobs {{ hw.concurrency }} install RUN_FC_CACHE_TEST=false
+      if: <2.19
+    # 2.19 dropped autotools
+    - run: meson setup build $MESON_ARGS
+      if: '>=2.19'
+    - run: meson install -C build
+      if: '>=2.19'
     - rm -rf {{prefix}}/share/doc
 
-    - sed -i 's|<cachedir>{{prefix}}/var/cache/fontconfig</cachedir>|<cachedir prefix="relative">../../var/cache/fontconfig</cachedir>|' {{prefix}}/etc/fonts/fonts.conf
+    # the per-user xdg cachedir remains. fontconfig resolves a "relative" one against the CWD
+    - sed -i '\|<cachedir>{{prefix}}/var/cache/fontconfig</cachedir>|d' {{prefix}}/etc/fonts/fonts.conf
+    # see runtime.env
+    - ln -s fonts.conf {{prefix}}/etc/fonts/pkgx.conf
+  env:
+    MESON_ARGS:
+      - --prefix={{prefix}}
+      - --libdir=lib
+      - --buildtype=release
+      - --wrap-mode=nofallback
+      - -Dxml-backend=expat
+      - -Dcache-build=disabled
+      - -Dtests=disabled
+      - -Ddoc=disabled
 
-test: fc-list
+# the built-in config path is the build prefix, so point at the shipped one.
+# pkgx.conf is a new name so that older bottles, whose fonts.conf writes its
+# cache relative to the CWD, keep using the built-in fallback.
+runtime:
+  env:
+    FONTCONFIG_PATH: ${{prefix}}/etc/fonts
+    FONTCONFIG_FILE: ${{prefix}}/etc/fonts/pkgx.conf
+
+test:
+  - fc-list
+  - fc-conflist | tee out
+  - grep conf.d out
+  # a CWD-relative cachedir would land in ./var
+  - run: fc-cache
+    working-directory: a/b
+  - test ! -e var
 
 provides:
   - bin/fc-cache
