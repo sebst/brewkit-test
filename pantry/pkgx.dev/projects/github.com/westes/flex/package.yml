@@ -1,5 +1,5 @@
 distributable:
-  url: https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz
+  url: https://github.com/westes/flex/releases/download/v{{version}}/flex-{{version}}.tar.gz
   strip-components: 1
 
 versions:
@@ -20,6 +20,8 @@ build:
       - --with-pic
       - --disable-bootstrap
       - --enable-shared
+      # flex execs this as compiled in; a bare name is looked up on PATH
+      - ac_cv_path_M4=m4
     darwin:
       MACOSX_DEPLOYMENT_TARGET: 10.6 #FIXME our default (11) breaks the build
     linux:
@@ -28,6 +30,9 @@ build:
 
 test:
   script: |
+    test "$(flex --version)" = "flex {{version}}"
+    # an absolute m4 path only works on the machine that built it
+    if grep -aq /bin/m4 "{{prefix}}/bin/flex"; then exit 1; fi
     flex test.flex
     cc lex.yy.c -lfl
     OUT=$(echo "Hello World" | ./a.out)
